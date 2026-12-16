@@ -8,8 +8,6 @@ qtail:
 
 content/default_config.py:
 	curl --fail --output $@ https://raw.githubusercontent.com/qtile/qtile/master/libqtile/resources/default_config.py
-	# delete the license header; it's annoying to scroll past
-	sed '1,26d' -i $@
 
 .PHONY: update-release
 update-release:
